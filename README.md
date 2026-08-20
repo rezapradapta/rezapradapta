@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Reza 👋
 
-<!--
-**rezapradapta/rezapradapta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a customer support and operations professional with experience in customer service, e-commerce support, team leadership, escalations, and cross-functional coordination.
 
-Here are some ideas to get you started:
+### Areas I work with:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Customer Support
+- Customer Experience
+- E-commerce Operations
+- Team Leadership
+- Complaint & Escalation Management
+- Process Improvement
+- Shopify
+- Gorgias
+- Aircall
+- Slack
+
+  I'm currently exploring remote customer support and operations opportunities.
